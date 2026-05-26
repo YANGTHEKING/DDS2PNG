@@ -1,0 +1,5 @@
+{
+  "name": "dds2png",
+  "version": "1.0.0",
+  "dependencies": ["directxtex"]
+}
